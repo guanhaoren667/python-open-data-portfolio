@@ -1,4 +1,4 @@
-<img width="4032" height="444" alt="image" src="https://github.com/user-attachments/assets/34ac084f-795f-4e14-9a2c-ffc9a1bd7ba5" /># Python 政府開放資料 API 作品集網站
+# Python 政府開放資料 API 作品集網站
 
 本專案使用 Python 串接 10 項政府開放資料 API，
 進行 JSON 資料讀取、欄位整理與 HTML 表格產生，
